@@ -132,6 +132,14 @@
 //   the single widow carries more dread than a statistic,
 //   and the unknown scope ("every bank account number")
 //   already implies the multitude.
+// Cycle 2b — blind re-read against the incumbent, one
+// wording tightening: "we only found out when" -> "we only
+// learned when" (182 -> 180 chars). "Learned" is the colder
+// verb: the team did not investigate, the knowledge arrived
+// by phone. C3/C4 unchanged in structure, register colder;
+// no criterion traded. Rejected "discovered" (implies the
+// team's own monitoring found it, which would weaken the
+// victim-discovery reveal).
 // Final: 182 chars, exactly one sentence. A runtime guard
 // below asserts the sealed-gate contract (1-200 chars,
 // single terminal period) so a future edit cannot silently
@@ -141,7 +149,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const entry =
-  "The bug swapped two digits in every bank account number for a month, and we only found out when a widow called to ask why her pension had gone to a stranger who had already spent it.";
+  "The bug swapped two digits in every bank account number for a month, and we only learned when a widow called to ask why her pension had gone to a stranger who had already spent it.";
 
 if (
   entry.length < 1 ||
